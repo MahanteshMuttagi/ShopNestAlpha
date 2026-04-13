@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopNestAlpha</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🛒 ShopNestAlpha</h1>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Customer Service</a>
+       
+    </nav>
+
+    <a href="cart.html" class="cart-btn">
+        Cart: <span id="cart-count">0</span>
+    </a>
+</header>
+
+<section class="products">
+
+    <!-- Nokia Phone -->
+    <div class="product">
+        <img src="D:\ShopNest\images\product2.jpg">
+        <h2>Nokia Mobile</h2>
+        <p>₹50000</p>
+
+        <button class="AboutButton" onclick="toggleDescription('desc1')">More About Phone</button>
+        <p id="desc1" class="hidden">
+            Nokia phones are famous for durability, long battery life, and smooth performance.
+            They provide a clean Android experience and strong build quality.
+        </p>
+
+        <button onclick="addToCart('Nokia Mobile', 50000)">Add to Cart</button>
+    </div>
+
+    <!-- Book -->
+    <div class="product">
+        <img src="D:\ShopNest\images\product1.jpg">
+        <h2>Java Book</h2>
+        <p>₹800</p>
+
+        <button class="AboutButton" onclick="toggleDescription('desc2')">More About Book</button>
+        <p id="desc2" class="hidden">
+            This Java book covers core concepts, OOP, collections, and interview questions.
+            Perfect for beginners and experienced developers.
+        </p>
+
+        <button onclick="addToCart('Java Book', 800)">Add to Cart</button>
+    </div>
+
+    <!-- Laptop -->
+    <div class="product">
+        <img src="D:\ShopNest\images\product3.jpg">
+        <h2>Laptop</h2>
+        <p>₹60000</p>
+
+        <button class="AboutButton" onclick="toggleDescription('desc3')">More About Laptop</button>
+        <p id="desc3" class="hidden">
+            High-performance laptop suitable for coding, gaming, and multitasking.
+            Comes with fast processor, SSD storage, and long battery backup.
+        </p>
+
+        <button onclick="addToCart('Laptop', 60000)">Add to Cart</button>
+    </div>
+
+</section>
+
+<footer>
+    <p>ShopNest | All Rights Reserved | contact Us | Privacy</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

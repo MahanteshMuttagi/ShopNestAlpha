@@ -1,0 +1,123 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #242020;
+}
+
+/* HEADER */
+header {
+    background: #083f75;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+/* NAV MENU */
+nav {
+    display: flex;
+    gap: 20px;
+    color: red;
+}
+
+/* NAV LINKS */
+nav a {
+    color: rgb(23, 20, 20);
+    text-decoration: none;
+    font-size: 16px;
+}
+.cart-btn {
+    background:rgb(140, 140, 33);
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+
+
+/* CART BUTTON */
+header a {
+    background: black;
+    color: white;
+    padding: 8px 12px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* FOOTER */
+footer {
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+/* PRODUCTS */
+.products {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    flex-wrap: wrap;   
+}
+
+/* PRODUCT CARD */
+.product {
+    background: white;
+    padding: 15px;
+    text-align: center;
+    border-radius: 10px;
+    width: 220px;
+    margin: 10px;
+}
+
+/* IMAGE */
+.product img {
+    width: 100%;
+}
+
+/* ADD TO CART BUTTON */
+.product button {
+    background:light rgb(201, 201, 107);   
+    color: blue;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 5px;
+}
+
+/* MORE BUTTON */
+.AboutButton {
+    background: #43a4e6;  
+    margin-bottom: 5px;
+}
+
+/* HOVER EFFECT */
+.product button:hover {
+    opacity: 0.8;
+}
+
+/* HIDE TEXT */
+.hidden {
+    display: none;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+    .products {
+        flex-direction: column;
+        align-items: center;
+    }
+     header {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+     
+}
+
+
+ 

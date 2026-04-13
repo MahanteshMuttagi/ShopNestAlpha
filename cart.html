@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cart - ShopNest</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🛒 Your Cart</h1>
+    <a href="index.html">⬅ Back to Shop</a>
+</header>
+
+<section style="padding:20px;">
+    <h2 style="color: white;">Products Added:</h2>
+
+    <div id="cart-container"></div>
+
+    <h3  style="color: yellow;" id="total"></h3>
+
+    <h4 style="color: yellow; background-color: black; padding: 10px; text-align: center;">
+    BUY Items
+</h4>
+</section>
+
+
+
+<footer>
+    <p>ShopNest | All Rights Reserved | contact Us | Privacy</p>
+</footer>
+
+<script>
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+let container = document.getElementById("cart-container");
+
+let total = 0;
+
+if (cart.length === 0) {
+    container.innerHTML = "<p>Your cart is empty 😔</p>";
+} else {
+    cart.forEach((item, index) => {
+        let div = document.createElement("div");
+        div.style.background = "white";
+        div.style.padding = "10px";
+        div.style.margin = "10px";
+        div.style.borderRadius = "8px";
+
+        div.innerHTML = `
+            <h4>${item.name}</h4>
+            <p>Price: ₹${item.price}</p>
+            <button onclick="removeItem(${index})">Remove</button>
+        `;
+
+        container.appendChild(div);
+        total += item.price;
+    });
+}
+
+document.getElementById("total").innerText = "Total: ₹" + total;
+
+function removeItem(index) {
+    cart.splice(index, 1);
+    localStorage.setItem("cart", JSON.stringify(cart));
+    location.reload();
+}
+</script>
+
+
+
+</body>
+</html>
